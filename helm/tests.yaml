@@ -3,8 +3,10 @@ tests:
     - values/operators.yaml
     - values/alpha.yaml
     - values/traefik.yaml
+    - tests/alpha-1.yaml
   staging.yaml:
     - values/operators.yaml
     - values/go-deploy.yaml
     - values/staging.yaml
     - values/traefik.yaml
+    - tests/staging.yaml
